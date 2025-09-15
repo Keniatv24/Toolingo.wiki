@@ -4,7 +4,8 @@
 <img width="528" height="535" alt="Captura de pantalla 2025-09-04 125324" src="https://github.com/user-attachments/assets/f6633041-059d-4f5b-b1ee-c6c61bad9809" />
 
 
-### Nombre del proyecto: Toolingo
+### Nombre del proyecto: 
+## **Toolingo**
 ###  Descripción corta:
  Marketplace digital para alquiler de equipos y herramientas cerca de tu ubicación.
 
